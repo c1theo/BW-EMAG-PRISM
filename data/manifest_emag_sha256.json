@@ -1,0 +1,91 @@
+{
+  "benchmark": "BW-EMAG-PRISM-6Disc-Maxwell-v1",
+  "elapsed_s": 40.57,
+  "maxwell_law_verification": {
+    "TMM_ThinFilm_Optics": {
+      "unitarity_err": 8.881784197001252e-16,
+      "R_peak_pct": 94.87850590432286
+    },
+    "Waveguide_Helmholtz_S11": {
+      "passivity_err": 1.7763568394002505e-15,
+      "S11_pct": 40.972594852946806
+    },
+    "Microstrip_Patch_Mismatch": {
+      "passivity_err": 0.0,
+      "S11_pct": 24.022295064520478
+    },
+    "Ferromag_Eddy_CoreLoss": {
+      "poynting_err": 3.0958146445627893e-12,
+      "P_loss_W_m2": 157.50388927334296
+    },
+    "PhasedArray_Mutual_SLL": {
+      "power_bal_err": 1.8420675530458238e-16,
+      "SLL_pct": 8.690437586936195
+    },
+    "RF_SAR_ThermalRise": {
+      "energy_bal_err": 5.621796469477813e-15,
+      "dT_peak_K": 0.8187760769615793
+    }
+  },
+  "dataset_npz": {
+    "file": "data/emag_6disc_datasets.npz",
+    "bytes": 224162,
+    "sha256": "c449d3b884b3bda9e1807186d043ad0aeaddc8a8415897840e767157fde026c2"
+  },
+  "disciplines": {
+    "TMM_ThinFilm_Optics": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 75.22069817920888,
+      "y_test_std": 13.311893060163964,
+      "coarse_test_mape_pct": 11.365327184653877
+    },
+    "Waveguide_Helmholtz_S11": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 47.691742590543456,
+      "y_test_std": 23.567051745939143,
+      "coarse_test_mape_pct": 111.57195369439354
+    },
+    "Microstrip_Patch_Mismatch": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 52.52385678144859,
+      "y_test_std": 25.105591043536773,
+      "coarse_test_mape_pct": 111.32732839091786
+    },
+    "Ferromag_Eddy_CoreLoss": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 746.4724575007415,
+      "y_test_std": 968.8588916871324,
+      "coarse_test_mape_pct": 641.9356397395311
+    },
+    "PhasedArray_Mutual_SLL": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 15.515835202258405,
+      "y_test_std": 20.342645094692667,
+      "coarse_test_mape_pct": 11.303138120598275
+    },
+    "RF_SAR_ThermalRise": {
+      "direction": "upper",
+      "n_train": 90,
+      "n_cal": 40,
+      "n_test": 60,
+      "y_test_mean": 0.5643673327311537,
+      "y_test_std": 0.4164191564875609,
+      "coarse_test_mape_pct": 104.2529455965813
+    }
+  }
+}
